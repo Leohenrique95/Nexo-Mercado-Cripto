@@ -2,20 +2,6 @@
 
 Aplicação Angular desenvolvida como trabalho prático da disciplina de Programação Front-End (ADS - UniCesumar).
 
-## 👥 Grupo
-
-|  RA:        | Nome:                        |
-|-------------|------------------------------|
-| 25164877-2  | Leonardo Henrique da Silva   |
-| 25178076-2  | Rafael de Oliveira Ferreira  |
-| 25349592-2  | Thiago Pereira de Paula      |
-| 25000009-2  | Leonardo Luca Lopes          |
-| 25029143-2  | Luan Hauer Silva             |
-| 24062217-2  | Eduardo C. Antunes Francisco |
-| 24297616-2  | Bruno dos Santos Rodrigues   |
-
----
-
 ## 📋 Sobre o Projeto
 
 NEXO é um dashboard de criptomoedas em tempo real com duas páginas funcionais:
